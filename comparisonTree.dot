@@ -1,0 +1,26 @@
+digraph TreeComparison {
+  rankdir=LR;
+  node [shape=circle, fontname="Arial"];
+  subgraph cluster_m {
+    label="M-ary Tree";
+    style=rounded;
+    m0 [label="A"];
+    m0 -> m1;
+    m1 [label="B"];
+    m0 -> m2;
+    m2 [label="C"];
+    m0 -> m3;
+    m3 [label="D"];
+  }
+  subgraph cluster_b {
+    label="Binary Tree (Left-Child Right-Sibling)";
+    style=rounded;
+    b0 [label="A"];
+    b0 -> b1 [label="L"];
+    b1 [label="B"];
+    b1 -> b2 [label="R"];
+    b2 [label="C"];
+    b2 -> b3 [label="R"];
+    b3 [label="D"];
+  }
+}
